@@ -1,11 +1,11 @@
 Welcome to the Mine_mode wiki!
 <HTML>
-  <ГОЛОВА>
+  <head>
     <TITLE>Моды для Minecraft</TITLE>
-     <стиль> 
+     <style> 
       html { высота: 100%; }
       body { margin: 0; height: 100%; background: url(fone.jpg); background-size: обложка; background-attachment: fixed; }
- .пример1{ 
+ .primer1{ 
       цвет: #00ff00;
       }
      </style>
